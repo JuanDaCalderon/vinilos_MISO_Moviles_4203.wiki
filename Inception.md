@@ -4,6 +4,10 @@ Lunes de 7:00 pm a 8:00 pm
 # Acuerdos de trabajo
 [Contrato aplicaciones movil.pdf](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/12910267/Contrato.aplicaciones.movil.pdf)
 
+## Mockup navegable
+
+https://www.figma.com/file/Cj6HY4ezVaboEQVDc9jhJ6/Vinilos-MockUps?type=design&node-id=52-585&mode=design&t=62DJmQiIjiXP5gjs-0
+
 # Historias de usuario
 
 
