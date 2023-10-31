@@ -9,3 +9,6 @@ https://www.youtube.com/watch?v=bUmzRJuUsHM&ab_channel=luiscortes
 # Semana 3
 
 https://www.youtube.com/watch?v=mctcmj39rjE&ab_channel=luiscortes
+
+# Semana 4
+https://youtu.be/TAlc3T3BDI0
