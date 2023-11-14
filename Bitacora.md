@@ -15,3 +15,5 @@ https://youtu.be/TAlc3T3BDI0
 
 # Semana 5
 https://youtu.be/-hcmLehbpTc?si=AsYCQPSwglFPYpxd
+
+# Semana 6
