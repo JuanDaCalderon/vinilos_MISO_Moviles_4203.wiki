@@ -17,3 +17,4 @@ https://youtu.be/TAlc3T3BDI0
 https://youtu.be/-hcmLehbpTc?si=AsYCQPSwglFPYpxd
 
 # Semana 6
+https://youtu.be/ycSpxnKaZSY
