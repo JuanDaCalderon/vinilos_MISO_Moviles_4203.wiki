@@ -14,3 +14,14 @@ https://youtu.be/ycSpxnKaZSY
 
 # Burndown chart Sprint 1
 [Burndown chart sprint 1.pdf](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13358830/Burndown.chart.sprint.1.pdf)
+
+# Perfilamiento en dispositivos fisicos
+
+## Poco M4 Pro
+https://youtu.be/Y23oxa585Jo
+
+## Samsung A10S
+https://youtu.be/eyVsB9prUFg
+
+## Xiamoi Redmi A1
+https://youtu.be/SAu9QQd5ems
