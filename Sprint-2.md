@@ -37,6 +37,13 @@ https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/8ee9
 ### Performance
 ![image](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/3a470670-aaca-4e22-bb2a-eb040c8a4a80)
 
+# Prueba monkey
+## Video
+https://youtube.com/shorts/lyEFW5_4CVk?feature=share
+## Log resultado
+[Log pruebas monkey.txt](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13371305/Log.pruebas.monkey.txt)
+
+
 
 
 
