@@ -18,7 +18,7 @@ https://youtu.be/ycSpxnKaZSY
 # Perfilamiento en dispositivos fisicos
 
 ## Poco M4 Pro
-https://youtu.be/Y23oxa585Jo
+https://youtu.be/Kwa6eyZGjes
 
 ## Samsung A10S
 https://youtu.be/eyVsB9prUFg
