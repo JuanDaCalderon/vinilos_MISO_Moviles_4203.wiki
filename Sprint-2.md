@@ -27,7 +27,7 @@ https://youtu.be/eyVsB9prUFg
 https://youtu.be/SAu9QQd5ems
 
 ## Prueba automatizada ripper
-Prueba generada a partir de TestLab de firebase (Pruebas Robo)
+Prueba generada a partir de TestLab de firebase (Pruebas Robo) Pixel 5, nivel de API 30
 ### SiteMap
 ![sitemap](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/68a0f5f8-5dba-4bfe-922d-3babf860a9c7)
 
