@@ -18,10 +18,26 @@ https://youtu.be/ycSpxnKaZSY
 # Perfilamiento en dispositivos fisicos
 
 ## Poco M4 Pro
-https://youtu.be/Kwa6eyZGjes
+https://youtu.be/Y23oxa585Jo
 
 ## Samsung A10S
 https://youtu.be/eyVsB9prUFg
 
 ## Xiamoi Redmi A1
 https://youtu.be/SAu9QQd5ems
+
+## Prueba automatizada ripper
+Prueba generada a partir de TestLab de firebase (Pruebas Robo)
+### SiteMap
+![sitemap](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/68a0f5f8-5dba-4bfe-922d-3babf860a9c7)
+
+### Video
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/8ee9a885-b761-4303-8855-3eb5b2df1562
+
+### Performance
+![image](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/3a470670-aaca-4e22-bb2a-eb040c8a4a80)
+
+
+
+
+
