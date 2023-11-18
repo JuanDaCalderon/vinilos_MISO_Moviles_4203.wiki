@@ -44,6 +44,33 @@ https://youtube.com/shorts/lyEFW5_4CVk?feature=share
 [Log pruebas monkey.txt](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13371305/Log.pruebas.monkey.txt)
 
 
+## Pruebas con Espresso
+
+### Videos con evidencia
+
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/7d7b4ffa-0fc5-40a2-bb09-8ea81eee5e18
+
+
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/9ca3f16d-893f-40ad-bb74-82c4e78a90fe
+
+
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/7cd2b451-0dd6-455d-a3fe-bd3936deb968
+
+
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/6f187ce0-d179-45f5-9e01-f87aebb2a151
+
+
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/9bc7af46-adcf-47a9-8aaf-be4e486d00e2
+
+
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/71b56155-15dc-461a-afda-5b51eac5bb5e
+
+
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/f3ed4cc2-2659-419f-9217-03cb903421c9
+
+
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/b93bb1a5-b133-41d6-ab22-04100db0af95
+
 
 
 
