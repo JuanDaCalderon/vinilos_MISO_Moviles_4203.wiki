@@ -21,12 +21,10 @@ https://youtu.be/ycSpxnKaZSY
 [Burndown chart sprint 1.pdf](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13358830/Burndown.chart.sprint.1.pdf)
 
 ## Estrategia de Pruebas Automatizadas
-
-
+[Estrategia pruebas sprint 2.pdf](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13401718/Estrategia.pruebas.sprint.2.pdf)
 
 ## Diseños arquitectónicos del sistema
-
-
+[Diseño arquitectónico del sistema sprint 2.pdf](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13401719/Diseno.arquitectonico.del.sistema.sprint.2.pdf)
 
 ## Perfilamiento en dispositivos fisicos
 
@@ -55,7 +53,6 @@ https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/8ee9
 https://youtube.com/shorts/lyEFW5_4CVk?feature=share
 ### Log resultado
 [Log pruebas monkey.txt](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13371305/Log.pruebas.monkey.txt)
-
 
 ## Pruebas con Espresso
 
