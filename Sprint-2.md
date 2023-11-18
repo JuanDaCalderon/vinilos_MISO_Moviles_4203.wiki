@@ -48,7 +48,7 @@ https://youtube.com/shorts/lyEFW5_4CVk?feature=share
 
 ### Videos con evidencia
 
-![sitemap] https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/7d7b4ffa-0fc5-40a2-bb09-8ea81eee5e18
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/7d7b4ffa-0fc5-40a2-bb09-8ea81eee5e18
 
 
 https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/9ca3f16d-893f-40ad-bb74-82c4e78a90fe
