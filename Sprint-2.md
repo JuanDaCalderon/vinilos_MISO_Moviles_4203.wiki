@@ -23,18 +23,25 @@ https://youtu.be/ycSpxnKaZSY
 ## Estrategia de Pruebas Automatizadas
 [Estrategia pruebas sprint 2.pdf](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13401718/Estrategia.pruebas.sprint.2.pdf)
 
-Se greneraron pruebas automatizadas con la herramienta Espresso  en los cuales se abarcaron 4 escenarios diferente y se probaron las Historias de usuarios HU001, HU002 y HU007 , las cuales fueron exitosas 
+Se greneraron pruebas automatizadas con la herramienta Espresso  en los cuales se abarcaron 4 escenarios diferente y se probaron las Historias de usuarios HU01, HU02, HU03, HU04, HU05 y HU07 , las cuales fueron exitosas.
 
 ### Funcionalidades cubiertas
-- Crear Album
-- Listar Albumes
-- Detallar Album
+ - Crear Album
+ - Listar Albumes
+ - Detallar Album
+ - Listar artistas
+ - Detallar artista
+ - Listar coleccionistas
 
 ### Escenarios de pruebas automatizadas
  - Crear album
  - Listar Albumes
  - Detallar Album
- - Flujo completo 
+ - Listar artistas
+ - Detallar artista
+ - Listar coleccionistas
+ - Flujo completo sprint 1
+ - Flujo completo sprint 2
 
 ## Diseños arquitectónicos del sistema
 [Diseño arquitectónico del sistema sprint 2.pdf](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13401719/Diseno.arquitectonico.del.sistema.sprint.2.pdf)
