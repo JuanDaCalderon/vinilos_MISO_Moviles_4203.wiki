@@ -26,6 +26,16 @@ https://youtu.be/ycSpxnKaZSY
 ## Diseños arquitectónicos del sistema
 [Diseño arquitectónico del sistema sprint 2.pdf](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13401719/Diseno.arquitectonico.del.sistema.sprint.2.pdf)
 
+## Micro-optimizaciones
+
+Se inspeccionó el código con la herramienta de code inspector y lint, lo que nos permitió identificar cosas a mejorar que afectan el performance de la aplicación. Algunos de los recursos que están sin usar se dejaron ya que en el futuro se utilizarán.
+Para el caso de estas micro-optimizaciones, el enfoque estuvo en mejorar el performance.
+
+* Cache Manager: Cuando se consultan los detalles de un Album y de un Artistas; la primera vez este hace una petición al backend para traer la información de dicho Album y/o Artista, sin embargo la segunda vez este ya no hace la petición ya que el objeto que tiene la información de estos esta guardado en Cache con un Hash Map
+* Se removieron las definiciones de variables dentro de los ciclos para que así estas no sean re-definidas nuevamente cada iteración del ciclo
+
+![Micro-optimizaciones](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/a7eac627-2cb6-448c-94f8-31dd7e633380)
+
 ## Perfilamiento en dispositivos fisicos
 
 ### Poco M4 Pro
