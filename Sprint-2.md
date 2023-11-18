@@ -72,6 +72,8 @@ https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/f3e
 https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/b93bb1a5-b133-41d6-ab22-04100db0af95
 
 
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/edbfbb09-429c-4fc9-be2d-5c68de263018
 
 
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/5fbcc6fb-276b-4ad0-82f7-6dcebc68c521
 
