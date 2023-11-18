@@ -17,7 +17,7 @@ https://youtu.be/ycSpxnKaZSY
 
 ![Moviles - Retro sprint 1 (1)](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/124101392/8c5d4c25-1a49-4c44-ba58-1f6c60c350b4)
 
-## Burndown chart Sprint 1
+## Burndown chart y reflexión de la estimación del Sprint 1
 [Burndown chart sprint 1.pdf](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13358830/Burndown.chart.sprint.1.pdf)
 
 ## Perfilamiento en dispositivos fisicos
