@@ -1,4 +1,7 @@
 
+## Reunion de equipo semana 7
+https://youtu.be/XJELbj47WhM
+
 ## Reporte accesibilidad
 ### Inicial
 https://youtu.be/OMDzfiUgXgE?si=6qPyry95JupIYvHe
