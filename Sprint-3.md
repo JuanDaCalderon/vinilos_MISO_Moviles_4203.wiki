@@ -1,5 +1,6 @@
 
-## Reunion de equipo semana 7
+## Evidencias de reuniones semanas 7 y 8
+### Semana 7
 https://youtu.be/XJELbj47WhM
 
 ## Reporte accesibilidad
