@@ -45,3 +45,9 @@ Se greneraron pruebas automatizadas con la herramienta Espresso  en los cuales s
 [Diseño arquitectónico del sistema sprint 3.pdf](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13482388/Diseno.arquitectonico.del.sistema.sprint.3.pdf)
 
 ## Perfilamiento en dispositivos fisicos
+### Poco M4 PRO
+https://youtu.be/i2VMhAYW4E8
+###Xiaomi Redmi 9A
+
+###Xiami Redmi A1
+
