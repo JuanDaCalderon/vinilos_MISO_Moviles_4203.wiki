@@ -2,11 +2,13 @@
 ## Evidencias de reuniones semanas 7 y 8
 ### Semana 7
 https://youtu.be/XJELbj47WhM
+### Semana 8
+https://youtu.be/eF5XIDidDI0
 
 ## Reporte accesibilidad
 ### Inicial
 https://youtu.be/OMDzfiUgXgE?si=6qPyry95JupIYvHe
-## Despues de ajustes de accesibilidad
+### Despues de ajustes de accesibilidad
 https://youtu.be/34hi1Acsqo0
 
 ## Retrospectiva Sprint 2
