@@ -47,7 +47,9 @@ Se greneraron pruebas automatizadas con la herramienta Espresso  en los cuales s
 ## Perfilamiento en dispositivos fisicos
 ### Poco M4 PRO
 https://youtu.be/i2VMhAYW4E8
+
 ###Xiaomi Redmi 9A
+https://youtu.be/4dKN-yVzZH4
 
 ###Xiami Redmi A1
 
