@@ -48,8 +48,9 @@ Se greneraron pruebas automatizadas con la herramienta Espresso  en los cuales s
 ### Poco M4 PRO
 https://youtu.be/i2VMhAYW4E8
 
-###Xiaomi Redmi 9A
+### Xiaomi Redmi 9A
 https://youtu.be/4dKN-yVzZH4
 
-###Xiami Redmi A1
+### Xiami Redmi A1
+https://youtu.be/DzxgmpPE1Gg
 
