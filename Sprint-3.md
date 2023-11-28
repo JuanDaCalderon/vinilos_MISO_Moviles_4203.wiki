@@ -44,3 +44,4 @@ Se greneraron pruebas automatizadas con la herramienta Espresso  en los cuales s
 ## Diseños arquitectónicos del sistema
 [Diseño arquitectónico del sistema sprint 3.pdf](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13482388/Diseno.arquitectonico.del.sistema.sprint.3.pdf)
 
+## Perfilamiento en dispositivos fisicos
