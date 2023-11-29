@@ -54,3 +54,9 @@ https://youtu.be/4dKN-yVzZH4
 ### Xiami Redmi A1
 https://youtu.be/DzxgmpPE1Gg
 
+## Prueba monkey
+### Video
+https://youtu.be/cAf64SIN32c
+### Log resultado
+[Resultado monkey.txt](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13495078/Resultado.monkey.txt)
+sultado
