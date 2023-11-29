@@ -39,7 +39,6 @@ Se greneraron pruebas automatizadas con la herramienta Espresso  en los cuales s
 ## Prueba automatizada ripper
 Prueba generada a partir de TestLab de firebase (Pruebas Robo)
 - Galaxy s22 Ultra / API 33
-- Pixel 7 Pro / API 33
 - Galaxy z Fold 2 / API 30
 
 ### SiteMap Galaxy s22 Ultra / API 33
@@ -50,6 +49,17 @@ https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/22bb
 
 ### Performance Galaxy s22 Ultra / API 33
 ![image](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/2ea05fc2-2e02-4254-bead-2a6c930cfd12)
+
+-----------------------------------------------------------------------------------------------------------------------------------------
+
+### SiteMap Galaxy z Fold 2 / API 30
+![sitemap_zfold](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/6bd11ddc-1459-4067-9263-7894be38bbcc)
+
+### Video Galaxy z Fold 2 / API 30
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/347cdfa9-37c2-4357-9430-88301fcd02e3
+
+### Performance Galaxy z Fold 2 / API 30
+![image](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/a2c3ac91-02a3-4ade-b3b6-3d3181a238ee)
 
 ### Funcionalidades cubiertas
  - Crear Album
