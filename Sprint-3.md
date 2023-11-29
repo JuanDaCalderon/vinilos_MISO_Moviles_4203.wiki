@@ -43,13 +43,13 @@ Prueba generada a partir de TestLab de firebase (Pruebas Robo)
 - Galaxy z Fold 2 / API 30
 
 ### SiteMap Galaxy s22 Ultra / API 33
-![sitemap](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/68a0f5f8-5dba-4bfe-922d-3babf860a9c7)
+![sitemap_s22](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/da93fab9-6173-4a06-b99b-0a41a9fb2961)
 
 ### Video Galaxy s22 Ultra / API 33
-https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/8ee9a885-b761-4303-8855-3eb5b2df1562
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/22bbe1fd-4cb2-4c75-aca1-b9e54eae3720
 
 ### Performance Galaxy s22 Ultra / API 33
-![image](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/3a470670-aaca-4e22-bb2a-eb040c8a4a80)
+![image](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/2ea05fc2-2e02-4254-bead-2a6c930cfd12)
 
 ### Funcionalidades cubiertas
  - Crear Album
