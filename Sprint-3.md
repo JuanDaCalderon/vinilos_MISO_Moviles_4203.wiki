@@ -36,7 +36,20 @@ _Despues de las micro-optimizaciones_
 
 Se greneraron pruebas automatizadas con la herramienta Espresso  en los cuales se abarcaron 4 escenarios diferentes y se probaron las Historias de usuarios HU01, HU02, HU03, HU04, HU05, HU06, HU07 y HU08, las cuales fueron exitosas.
 
+## Prueba automatizada ripper
+Prueba generada a partir de TestLab de firebase (Pruebas Robo)
+- Galaxy s22 Ultra / API 33
+- Pixel 7 Pro / API 33
+- Galaxy z Fold 2 / API 30
 
+### SiteMap Galaxy s22 Ultra / API 33
+![sitemap](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/68a0f5f8-5dba-4bfe-922d-3babf860a9c7)
+
+### Video Galaxy s22 Ultra / API 33
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/8ee9a885-b761-4303-8855-3eb5b2df1562
+
+### Performance Galaxy s22 Ultra / API 33
+![image](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/3a470670-aaca-4e22-bb2a-eb040c8a4a80)
 
 ### Funcionalidades cubiertas
  - Crear Album
