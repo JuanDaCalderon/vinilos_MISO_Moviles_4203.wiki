@@ -1,6 +1,5 @@
 ## APK
-[debug.zip](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13519592/debug.zip)
-
+[debug.zip](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13519610/debug.zip)
 
 ## Evidencias de reuniones semanas 7 y 8
 ### Semana 7
