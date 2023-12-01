@@ -14,6 +14,7 @@ https://youtu.be/eF5XIDidDI0
 [Burndown chart y reflexion estimacion sprint 2.pdf](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13465658/Burndown.chart.y.reflexion.estimacion.sprint.2.pdf)
 
 ## Estrategia de Pruebas Automatizadas
+[Estrategia pruebas sprint 3.pdf](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13519785/Estrategia.pruebas.sprint.3.pdf)
 
 Se greneraron pruebas automatizadas con la herramienta Espresso  en los cuales se abarcaron 4 escenarios diferentes y se probaron las Historias de usuarios HU01, HU02, HU03, HU04, HU05, HU06, HU07 y HU08, las cuales fueron exitosas.
 
