@@ -13,27 +13,6 @@ https://youtu.be/eF5XIDidDI0
 ## Burndown chart y reflexión de la estimación del Sprint 2
 [Burndown chart y reflexion estimacion sprint 2.pdf](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13465658/Burndown.chart.y.reflexion.estimacion.sprint.2.pdf)
 
-## Reporte accesibilidad
-### Inicial
-https://youtu.be/OMDzfiUgXgE?si=6qPyry95JupIYvHe
-### Despues de ajustes de accesibilidad
-https://youtu.be/34hi1Acsqo0
-
-## Micro-optimizaciones
-
-Se inspeccionó el código con la herramienta de code inspector y lint, lo que nos permitió identificar cosas a mejorar que afectan el performance de la aplicación. Algunos de los recursos que están sin usar se dejaron ya que en el futuro se utilizarán.
-Para el caso de estas micro-optimizaciones, el enfoque estuvo en mejorar el performance.
-
-* Cache Manager: Cuando se consultan los detalles de un Album y de un Artistas; la primera vez este hace una petición al backend para traer la información de dicho Album y/o Artista, sin embargo la segunda vez este ya no hace la petición ya que el objeto que tiene la información de estos esta guardado en Cache con un Hash Map
-* Se removieron las definiciones de variables dentro de los ciclos para que así estas no sean re-definidas nuevamente cada iteración del ciclo
-
-_Antes de las micro-optimizaciones_
-![Antes de micro](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/39b7763f-5537-428b-86b1-46cc80460562)
-
-_Despues de las micro-optimizaciones_
-![Despues de micro](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/cef32c20-443d-4c21-bd5d-eba5fcb2c029)
-
-
 ## Estrategia de Pruebas Automatizadas
 
 Se greneraron pruebas automatizadas con la herramienta Espresso  en los cuales se abarcaron 4 escenarios diferentes y se probaron las Historias de usuarios HU01, HU02, HU03, HU04, HU05, HU06, HU07 y HU08, las cuales fueron exitosas.
@@ -61,6 +40,26 @@ Se greneraron pruebas automatizadas con la herramienta Espresso  en los cuales s
 
 ## Diseños arquitectónicos del sistema
 [Diseño arquitectónico del sistema sprint 3.pdf](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13482388/Diseno.arquitectonico.del.sistema.sprint.3.pdf)
+
+## Reporte accesibilidad
+### Inicial
+https://youtu.be/OMDzfiUgXgE?si=6qPyry95JupIYvHe
+### Despues de ajustes de accesibilidad
+https://youtu.be/34hi1Acsqo0
+
+## Micro-optimizaciones
+
+Se inspeccionó el código con la herramienta de code inspector y lint, lo que nos permitió identificar cosas a mejorar que afectan el performance de la aplicación. Algunos de los recursos que están sin usar se dejaron ya que en el futuro se utilizarán.
+Para el caso de estas micro-optimizaciones, el enfoque estuvo en mejorar el performance.
+
+* Cache Manager: Cuando se consultan los detalles de un Album y de un Artistas; la primera vez este hace una petición al backend para traer la información de dicho Album y/o Artista, sin embargo la segunda vez este ya no hace la petición ya que el objeto que tiene la información de estos esta guardado en Cache con un Hash Map
+* Se removieron las definiciones de variables dentro de los ciclos para que así estas no sean re-definidas nuevamente cada iteración del ciclo
+
+_Antes de las micro-optimizaciones_
+![Antes de micro](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/39b7763f-5537-428b-86b1-46cc80460562)
+
+_Despues de las micro-optimizaciones_
+![Despues de micro](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/cef32c20-443d-4c21-bd5d-eba5fcb2c029)
 
 ## Prueba automatizada ripper
 Prueba generada a partir de TestLab de firebase (Pruebas Robo)
