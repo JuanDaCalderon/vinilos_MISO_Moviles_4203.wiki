@@ -82,6 +82,7 @@ https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/347c
  - Listar coleccionistas
  - Flujo completo sprint 1
  - Flujo completo sprint 2
+ - Flujo completo sprint 3
 
 ## Diseños arquitectónicos del sistema
 [Diseño arquitectónico del sistema sprint 3.pdf](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13482388/Diseno.arquitectonico.del.sistema.sprint.3.pdf)
