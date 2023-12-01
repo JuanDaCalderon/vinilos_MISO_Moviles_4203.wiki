@@ -38,6 +38,30 @@ _Despues de las micro-optimizaciones_
 
 Se greneraron pruebas automatizadas con la herramienta Espresso  en los cuales se abarcaron 4 escenarios diferentes y se probaron las Historias de usuarios HU01, HU02, HU03, HU04, HU05, HU06, HU07 y HU08, las cuales fueron exitosas.
 
+### Funcionalidades cubiertas
+ - Crear Album
+ - Listar Albumes
+ - Detallar Album
+ - Listar artistas
+ - Detallar artista
+ - Listar coleccionistas
+ - Detallar coleccionista
+ - Asociar track con un album
+
+### Escenarios de pruebas automatizadas
+ - Crear album
+ - Listar Albumes
+ - Detallar Album
+ - Listar artistas
+ - Detallar artista
+ - Listar coleccionistas
+ - Flujo completo sprint 1
+ - Flujo completo sprint 2
+ - Flujo completo sprint 3
+
+## Diseños arquitectónicos del sistema
+[Diseño arquitectónico del sistema sprint 3.pdf](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13482388/Diseno.arquitectonico.del.sistema.sprint.3.pdf)
+
 ## Prueba automatizada ripper
 Prueba generada a partir de TestLab de firebase (Pruebas Robo)
 - Galaxy s22 Ultra / API 33
@@ -62,30 +86,6 @@ https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/347c
 
 ### Performance Galaxy z Fold 2 / API 30
 ![image](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/71572762/a2c3ac91-02a3-4ade-b3b6-3d3181a238ee)
-
-### Funcionalidades cubiertas
- - Crear Album
- - Listar Albumes
- - Detallar Album
- - Listar artistas
- - Detallar artista
- - Listar coleccionistas
- - Detallar coleccionista
- - Asociar track con un album
-
-### Escenarios de pruebas automatizadas
- - Crear album
- - Listar Albumes
- - Detallar Album
- - Listar artistas
- - Detallar artista
- - Listar coleccionistas
- - Flujo completo sprint 1
- - Flujo completo sprint 2
- - Flujo completo sprint 3
-
-## Diseños arquitectónicos del sistema
-[Diseño arquitectónico del sistema sprint 3.pdf](https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/files/13482388/Diseno.arquitectonico.del.sistema.sprint.3.pdf)
 
 ## Perfilamiento en dispositivos fisicos
 ### Poco M4 PRO
