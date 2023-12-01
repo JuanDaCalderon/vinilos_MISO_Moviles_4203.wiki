@@ -106,3 +106,41 @@ https://youtu.be/cAf64SIN32c
 ## Pruebas con Espresso
 
 ### Videos con evidencia
+
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/805e963a-80d5-4af0-919f-bcd7cf1cec47
+
+
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/02995564-f19a-40e6-bb4e-2ed77ffdc04b
+
+
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/ab354175-62bb-42ed-9131-c005942f00b1
+
+
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/7bb8c638-784e-4e1f-a8fe-86ded1fc364f
+
+
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/0f7840fa-7ccc-4425-89af-9cb1f37f9a2e
+
+
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/f1f5899b-d696-4881-a8ea-c2fb79ed2de3
+
+
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/2742a0e9-1411-4dda-b232-25d330689f69
+
+
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/63140426-1f40-41cc-8d7b-337819cf4f92
+
+
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/690967fc-20a3-410a-aaba-81057639f869
+
+
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/1b7ba266-7878-4424-a21f-9c4b647219ec
+
+
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/a72266e0-4034-4cad-86f7-d6c0e0a7f57d
+
+
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/eda19206-676f-4991-bcf3-bd5e22d43eda
+
+
+https://github.com/JuanDaCalderon/vinilos_MISO_Moviles_4203/assets/120527122/a6c21d61-d886-48c0-9273-e1f194eb22a4
